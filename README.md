@@ -1,3 +1,3 @@
-# maboloar blog — refined demo
+# blog demo
 
 
